@@ -1,9 +1,9 @@
 {
-  "article_count": 198,
+  "article_count": 199,
   "catalog_path": "src/data/article-catalog.json",
   "canonical_status_counts": {
+    "local-original": 6,
     "migration-pending": 191,
-    "local-original": 5,
     "external-still-canonical": 1,
     "local-confirmed": 1
   },
