@@ -8,13 +8,13 @@ Generated deterministically from the current source inventory.
 
 ## Summary
 
-- Markdown documents checked: 232
-- Media references checked: 2807
-- Unique remote image URLs: 2144
+- Markdown documents checked: 235
+- Media references checked: 2810
+- Unique remote image URLs: 2147
 - Unique local image/CSS paths: 95
 - Missing local files: 0
 - Remote failures: 0
-- Remote checks skipped: 2144
+- Remote checks skipped: 2147
 
 ## Result
 
