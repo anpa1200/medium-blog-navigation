@@ -12,10 +12,11 @@
       "Reverse Engineering",
       "CPU Architecture",
       "Assembly",
-      "Debugging"
+      "Debugging",
+      "Bitwise Operations"
     ],
-    "images": 11,
-    "code_blocks": 18,
+    "images": 12,
+    "code_blocks": 21,
     "slug": "2026-12-25-cpu-registers-for-malware-analysts",
     "local_path": "2026/2026-12-25-cpu-registers-for-malware-analysts",
     "source_url": "https://1200km.com/articles/read/2026/2026-12-25-cpu-registers-for-malware-analysts",
